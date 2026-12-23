@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "BattleArena": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
