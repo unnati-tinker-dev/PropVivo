@@ -1,3 +1,13 @@
+#:property PublishAot=false
+
+class Program
+{
+    public static void Main()
+    {
+       var studentService =new StudentService(); 
+       studentService.FilterData();     //all Cs students will be listed.
+    }
+}
 public class StudentService
 {
     //In C#, a record is a special reference type (introduced in C# 9) 
@@ -39,7 +49,7 @@ public class StudentService
     {
         var students = GetStudents();
         var csStudents = students.Where(s => s.Department == "CS");
-        return csStudent.ToList();
+        return csStudents.ToList();
     }
 
 
